@@ -9,6 +9,13 @@ This project implements a synthesizable **4x4 Systolic Array** designed for high
 - **Verification:** UVM environment featuring constrained random stimulus and a latency-aware scoreboard.
 - **AI Integration:** Netlist exported in **JSON format** to serve as a graph-dataset for GNN-based PPA (Power, Performance, Area) prediction models.
 
+
+## Architectural Optimization: Pipelining Impact
+The core Processing Element (PE) was transformed from a single-cycle combinational MAC to a two-stage pipelined architecture to maximize throughput for high-frequency AI inference.
+
+<img width="545" height="398" alt="image" src="https://github.com/user-attachments/assets/5bb746d3-0d3c-4878-b0b7-69f3bd9a4a9a" />
+
+
 ## PPA Comparison & Correlation
 | Metric | SKY130 (Open Source) | Cadence PEX (Benchmarked) | Variance |
 | :--- | :--- | :--- | :--- |
